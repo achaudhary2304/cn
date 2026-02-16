@@ -1,0 +1,1 @@
+Use exit(1) when you want to notify of a error
